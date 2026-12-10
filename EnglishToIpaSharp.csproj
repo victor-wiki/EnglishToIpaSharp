@@ -14,6 +14,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove=".gitattributes" />
+    <None Remove=".gitignore" />
     <None Remove="data\CMU\cmudict-0.7b.phones.txt" />
     <None Remove="data\CMU\cmudict-0.7b.txt" />
     <None Remove="data\CMU_dict.db" />
