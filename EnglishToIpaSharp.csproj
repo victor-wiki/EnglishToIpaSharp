@@ -1,0 +1,53 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>victor-wiki.$(AssemblyName)</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>victor-wiki</Authors>
+    <Description>C# implementation of mphilli/English-to-IPA(https://github.com/mphilli/English-to-IPA).</Description>
+    <RepositoryUrl>https://github.com/victor-wiki/EnglishToIpaSharp</RepositoryUrl>
+    <AssemblyVersion>1.0.0</AssemblyVersion>
+    <FileVersion>1.0.0</FileVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="data\CMU\cmudict-0.7b.phones.txt" />
+    <None Remove="data\CMU\cmudict-0.7b.txt" />
+    <None Remove="data\CMU_dict.db" />
+    <None Remove="data\CMU_dict.json" />
+    <None Remove="data\phones.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="data\CMU\cmudict-0.7b.phones.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  <PackageCopyToOutput>true</PackageCopyToOutput>
+    </Content>
+    <Content Include="data\CMU\cmudict-0.7b.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  <PackageCopyToOutput>true</PackageCopyToOutput>
+    </Content>
+    <Content Include="data\CMU_dict.db">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  <PackageCopyToOutput>true</PackageCopyToOutput>
+    </Content>
+    <Content Include="data\CMU_dict.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  <PackageCopyToOutput>true</PackageCopyToOutput>
+    </Content>
+    <Content Include="data\phones.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  <PackageCopyToOutput>true</PackageCopyToOutput>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.14" />
+    <PackageReference Include="Pandas.NET" Version="0.6.0" />
+    <PackageReference Include="victor-wiki.SharpUtility" Version="1.0.1" />
+  </ItemGroup>
+
+</Project>
